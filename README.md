@@ -6,6 +6,8 @@ TALA is not an official COA or ALEMS system.
 
 ## Download
 
+Short link to share: **https://bit.ly/TALA-download** (it always opens the latest release).
+
 Go to the **[latest release](https://github.com/sojijimenez/tala-downloads/releases/latest)** and download `TALA-Setup-<version>.exe`. (If the page has no files yet, the first version is not out.)
 
 ## Install
