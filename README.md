@@ -38,11 +38,11 @@ To restore (for example on a new computer): install TALA, activate it with your 
 
 ## Changing computers
 
-A license belongs to one email on one computer. To move: back up on the old computer, restore on the new one (it needs its own license: send your email and the new computer code), then uninstall TALA on the old computer and answer **Yes** to "Also delete your TALA records".
+A license belongs to one email on one computer. To move: back up on the old computer, restore on the new one (it needs its own license: send your email and the new computer code), then uninstall TALA on the old computer and answer **Yes** to "Also delete your TALA records". The developer will cancel the old computer's license; it locks itself the next time it is online.
 
-## Updates
+## Updates and license checks
 
-When TALA starts it looks (once every 12 hours) at a tiny file on this page, `latest.json`, to see if a newer version exists, and says so. Nothing about you, your records or your computer is sent. Turn this off in **Help, Check for updates when TALA starts**. To update, download the new setup file and run it over the old one.
+Each time TALA starts, and every 6 hours while it is open, it looks (if there is internet) at a tiny file on this page, `latest.json`. The file says which version is newest, and lists computers whose license was **cancelled** (for example after a person moved to a new computer). If a newer version exists, TALA says so; download the new setup file and run it over the old one, and your records stay. If your computer is on the cancel list, TALA becomes read-only: you can still open, back up and export your records, but new work cannot be saved. With no internet nothing happens and TALA works as before. Nothing about you, your records or your computer is sent. This check cannot be turned off.
 
 ## Check your download
 
