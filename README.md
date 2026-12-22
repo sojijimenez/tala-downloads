@@ -15,11 +15,7 @@ Go to the **[latest release](https://github.com/sojijimenez/tala-downloads/relea
 1. Double-click `TALA-Setup-<version>.exe`.
 2. Windows may show a blue window, **Windows protected your PC**, because the program is not code-signed. Click **More info**, then **Run anyway**.
 3. Follow the installer. TALA installs for your user only and needs no administrator rights.
-4. Open TALA. On first start it asks for your email and shows a **computer code**.
-
-## License
-
-TALA works only with a license for your email and your computer. Send your email and the computer code to the person who shared TALA with you; you will get a license text back. Paste it into the box and click **Activate**. A license lasts 12 months. After it ends you can still open, back up and export your records, but new work dated after the license's last month cannot be saved until you renew.
+4. Open TALA and start adding your team. No license or sign-in is needed.
 
 ## Your records
 
@@ -36,15 +32,17 @@ Your records exist only on your computer, so make a backup now and then.
 3. Click **Back up this team now**, choose a folder (Downloads is the default) and click **Save**.
 4. Copy the `.tala` file somewhere else too, such as a USB stick or Google Drive.
 
-To restore (for example on a new computer): install TALA, activate it with your license, open **Setup**, click **Restore a team from a backup file...**, pick the `.tala` file and type its password if it has one. The team comes back as a **new** team; nothing you already have is overwritten. TALA shows a red bar when a team has no backup yet or the last one is a week old.
+To restore (for example on a new computer): install TALA, open **Setup**, click **Restore a team from a backup file...**, pick the `.tala` file and type its password if it has one. The team comes back as a **new** team; nothing you already have is overwritten. TALA shows a red bar when a team has no backup yet or the last one is a week old.
 
 ## Changing computers
 
-A license belongs to one email on one computer. To move: back up on the old computer, restore on the new one (it needs its own license: send your email and the new computer code), then uninstall TALA on the old computer and answer **Yes** to "Also delete your TALA records". The developer will cancel the old computer's license; it locks itself the next time it is online.
+Back up on the old computer, install TALA on the new one and restore. To remove the old copy, uninstall TALA there and answer **Yes** to "Also delete your TALA records".
 
-## Updates and license checks
+## Updates
 
-Each time TALA starts, and every 6 hours while it is open, it looks (if there is internet) at a tiny file on this page, `latest.json`. The file says which version is newest, and lists computers whose license was **cancelled** (for example after a person moved to a new computer). If a newer version exists, TALA says so; download the new setup file and run it over the old one, and your records stay. If your computer is on the cancel list, TALA becomes read-only: you can still open, back up and export your records, but new work cannot be saved. With no internet nothing happens and TALA works as before. Nothing about you, your records or your computer is sent. This check cannot be turned off.
+Each time TALA starts, and every 6 hours while it is open, it looks (if there is internet) at a tiny file on this page, `latest.json`, to see if there is a newer version. If there is, TALA says so; download the new setup file and run it over the old one, and your records stay. This check is the only time TALA goes online. Nothing about you, your records or your computer is sent. You can turn it off under **Help**, "Check for updates automatically". With no internet nothing happens and TALA works as before.
+
+If you have TALA 0.5.1 or older, install the new version to stop needing a license.
 
 ## Check your download
 
